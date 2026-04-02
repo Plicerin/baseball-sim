@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Baseball Sim</title>
+    <script>
+      // Redirect GitHub Pages 404s to the hash-based SPA route.
+      // Converts /baseball-sim/game/775296 → /baseball-sim/#/baseball-sim/game/775296
+      var pathSegmentsToKeep = 1; // keep '/baseball-sim'
+      var loc = window.location;
+      var fullPath = loc.pathname + loc.search + loc.hash;
+      loc.replace(
+        loc.protocol + '//' + loc.hostname + (loc.port ? ':' + loc.port : '') +
+        loc.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') +
+        '/#' + loc.pathname.slice(1) + (loc.search || '') + (loc.hash || '')
+      );
+    </script>
+  </head>
+  <body>
+  </body>
+</html>
